@@ -1,3 +1,4 @@
+// src/pages/Projects.tsx
 import "../styles/styles.css";
 import Calculator from "../components/Calculator";
 

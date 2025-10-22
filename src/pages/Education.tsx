@@ -1,3 +1,4 @@
+// src/pages/Education.tsx
 import "../styles/styles.css";
 import buLogo from "../assets/bu_logo.jpg";
 

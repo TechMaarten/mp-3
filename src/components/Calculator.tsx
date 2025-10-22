@@ -1,3 +1,4 @@
+// src/components/Calculator.tsx
 import { useState } from "react";
 import "../styles/calculator.css";
 
@@ -10,7 +11,7 @@ export default function Calculator() {
         const n1 = Number(num1);
         const n2 = Number(num2);
         let res: number | string = 0;
-
+        // perform calculations
         switch (operation) {
             case "+": res = n1 + n2; break;
             case "-": res = n1 - n2; break;

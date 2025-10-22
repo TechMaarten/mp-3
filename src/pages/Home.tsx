@@ -1,3 +1,4 @@
+// src/pages/Home.tsx
 import "../styles/styles.css";
 import profilePic from "../assets/NewLinkedInPhoto.jpg";
 

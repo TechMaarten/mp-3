@@ -1,3 +1,4 @@
+// src/pages/Leadership.tsx
 import "../styles/styles.css";
 import nsbeLogo from "../assets/nsbelogo.jpg";
 import umojaLogo from "../assets/umoja_logo.jpg";
